@@ -1,4 +1,4 @@
-# Reading note for Class 3
+# Reading note for Class 4
 
 1. What is Ubuntu?
 Ubuntu is a version of Linux. it is one of the most popular desktop operating systems. It was first released in 2004
