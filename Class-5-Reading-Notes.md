@@ -1,6 +1,6 @@
 # Class 05 Reading Notes
 
-
+[The Linux command line for beginners](https://ubuntu.com/tutorials/command-line-for-beginners#1-overview)
 
 1. Explain the terms “shell”, “terminal”, “cli”, and “command prompt”. Why are these still used today when we have graphical interfaces?
 
