@@ -21,5 +21,8 @@
 [What is RDP? And how to use it](https://www.comparitech.com/net-admin/what-is-rdp/)
 
 1. What is Windows Remote Desktop Connection?
+* The Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it.
 1. What is RDP?
+* The Windows Remote Desktop Connection tool gives users the ability to connect to a remote Windows PC or server over the internet or on a local network, giving them full access to the tools and software installed on it.
 1. What is the RDP port number?
+* 3389
